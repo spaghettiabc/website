@@ -225,3 +225,53 @@ export function lintSeedPublicRoutes(
 
 	return errors;
 }
+
+/** First path segment; "" for the homepage. */
+export function rootSegment(path: string): string {
+	return path.split(/[?#]/)[0].split("/")[1] ?? "";
+}
+
+/**
+ * Offline lint for seed redirects. EmDash matches redirects before pages, so a
+ * source on a live route hides that page. Entry slugs live only in the CMS, so
+ * whether a destination entry exists is checked by `redirects:verify`.
+ */
+export function lintSeedRedirects(
+	redirects: readonly { source: string; destination: string }[],
+): { code: string; message: string }[] {
+	const errors: { code: string; message: string }[] = [];
+	const fail = (source: string, problem: string) =>
+		errors.push({
+			code: "SEED_REDIRECT",
+			message: `redirect "${source}" ${problem}`,
+		});
+	const pageSlugs = new Set<string>([TRAINING_PAGE_SLUG, ...LEGAL_PAGE_SLUGS]);
+	const entryRoots = new Set(
+		Object.values(PUBLIC_COLLECTIONS).flatMap((route) =>
+			route.reservedSegment ? [route.reservedSegment] : [],
+		),
+	);
+	const sources = new Set(redirects.map((r) => r.source));
+
+	for (const { source, destination } of redirects) {
+		const root = rootSegment(source);
+		if (source !== "/" && source.endsWith("/")) {
+			fail(source, "ends with a slash; EmDash already matches both forms");
+		}
+		if (root === "" || root.startsWith("[")) {
+			fail(source, "would match the homepage or every page");
+		} else if (RESERVED_ROOT_SEGMENTS.has(root) || pageSlugs.has(root)) {
+			fail(source, `would hide the live route /${root}`);
+		}
+
+		const target = destination.split(/[?#]/)[0];
+		if (sources.has(target)) {
+			fail(source, `chains into another redirect (${target})`);
+		}
+		if (target.split("/").length > 2 && !entryRoots.has(rootSegment(target))) {
+			fail(source, `points at ${target}, which no public route serves`);
+		}
+	}
+
+	return errors;
+}

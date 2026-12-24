@@ -9,6 +9,7 @@ import {
 	entrySlug,
 	legalPagePath,
 	LEGAL_PAGE_SLUGS,
+	lintSeedRedirects,
 	recipeEntryPath,
 	recipesCatalogPath,
 	tourEntryPath,
@@ -62,5 +63,36 @@ describe("call-site path helpers", () => {
 describe("prefixed locale pages", () => {
 	it("generates no prefixed folders while the site is EN-only", () => {
 		assert.deepEqual([...PREFIXED_PAGE_LOCALES], []);
+	});
+});
+
+describe("lintSeedRedirects", () => {
+	const problems = (source: string, destination: string) =>
+		lintSeedRedirects([{ source, destination }]).map((e) => e.message);
+
+	it("accepts old paths that land on public routes", () => {
+		assert.deepEqual(problems("/contacts", "/contact"), []);
+		assert.deepEqual(problems("/tours/[slug]", "/experiences/[slug]"), []);
+		assert.deepEqual(problems("/newsletter", "/"), []);
+	});
+
+	it("rejects sources that would hide live routes", () => {
+		assert.match(problems("/contact", "/about-me")[0], /hide the live route/);
+		assert.match(problems("/training", "/about-me")[0], /hide the live route/);
+		assert.match(problems("/blog/old", "/blog")[0], /hide the live route/);
+		assert.match(problems("/[slug]", "/blog")[0], /every page/);
+		assert.match(problems("/", "/blog")[0], /homepage/);
+	});
+
+	it("rejects dead route prefixes, chains, and trailing slashes", () => {
+		assert.match(problems("/a", "/nowhere/b")[0], /no public route serves/);
+		assert.match(problems("/a/", "/blog")[0], /ends with a slash/);
+		assert.match(
+			lintSeedRedirects([
+				{ source: "/a", destination: "/b" },
+				{ source: "/b", destination: "/blog" },
+			])[0].message,
+			/chains into/,
+		);
 	});
 });

@@ -31,12 +31,14 @@ const count = state.migrations.length;
 
 if (seed) {
 	errors.push(...lintSchemaOnly(seed.seed));
+	let composed = seed.seed;
 	try {
-		errors.push(...(await validateSeedData(composeSeed(path.dirname(seed.path)))));
+		composed = composeSeed(path.dirname(seed.path));
+		errors.push(...(await validateSeedData(composed)));
 	} catch (e) {
 		errors.push({ code: "SEED_INVALID", message: e.message });
 	}
-	errors.push(...(await lintPublicRoutesForRepo(root, seed.collections)));
+	errors.push(...(await lintPublicRoutesForRepo(root, composed)));
 }
 
 let drift;

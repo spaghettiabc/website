@@ -97,7 +97,7 @@ if (!seed) {
 const problems = [
 	...state.errors,
 	...(await validateSeedData(seed.seed)),
-	...(await lintPublicRoutesForRepo(root, seed.collections)),
+	...(await lintPublicRoutesForRepo(root, seed.seed)),
 ];
 if (problems.length) {
 	console.error("schema:generate: cannot diff, fix these first (npm run schema:check):");

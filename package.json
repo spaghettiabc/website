@@ -41,6 +41,7 @@
     "schema:verify": "node scripts/schema/verify.mjs",
     "schema:drift": "node scripts/schema/drift.mjs",
     "content:push": "node --env-file-if-exists=.env scripts/seed/push.mjs",
+    "redirects:verify": "node scripts/seed/verify-redirects.mjs",
     "local:seed": "node scripts/seed/local.mjs",
     "local:wipe": "node scripts/wipe-local.mjs",
     "local:push": "node scripts/seed/push.mjs --local",

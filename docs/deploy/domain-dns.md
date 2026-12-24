@@ -71,8 +71,11 @@ If something fails, compare the records with your copy and fix them in Cloudflar
 ## 6. Finish
 
 1. Connect the domain to the production Worker right away: the old website can disappear at any time. Add the new hostnames to the Turnstile widget first.
-2. Turn on [Cloudflare Email Sending](email-and-turnstile.md#once-for-the-account).
-3. Add Google to the SPF record, where it is missing: `v=spf1 include:_spf.google.com include:spf.webapps.net ~all`. Keep one SPF record only.
-4. Optional: enable DNSSEC in Cloudflare, then add the DS record at Register.it.
+2. Redirect `www` to `spaghettiabc.com` in Cloudflare, as WordPress does today.
+3. Run `npm run redirects:verify -- --url https://spaghettiabc.com`: the old WordPress URLs must reach the new pages. They come with the content import.
+4. Submit `https://spaghettiabc.com/sitemap.xml` in Google Search Console, and watch **Redirects → 404 Errors** in the admin for the first weeks.
+5. Turn on [Cloudflare Email Sending](email-and-turnstile.md#once-for-the-account).
+6. Add Google to the SPF record, where it is missing: `v=spf1 include:_spf.google.com include:spf.webapps.net ~all`. Keep one SPF record only.
+7. Optional: enable DNSSEC in Cloudflare, then add the DS record at Register.it.
 
 Cloudflare's own guides: [DNS setup](https://developers.cloudflare.com/dns/zone-setups/full-setup/setup/), [DNSSEC](https://developers.cloudflare.com/dns/dnssec/).

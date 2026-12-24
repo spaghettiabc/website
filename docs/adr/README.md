@@ -55,3 +55,4 @@ Keep the choice, the boundary, the reason, and the rejected alternatives that ma
 - [0018 — The seed is split into schema, real content, and demo data](0018-seed-split.md)
 - [0019 — Recensioni Google are entered by hand](0019-manual-google-reviews.md) (`accepted`)
 - [0020 — A Ricetta is structured fields, one dish per entry](0020-structured-recipes.md)
+- [0021 — Old WordPress URLs redirect through EmDash](0021-wordpress-redirects.md)
