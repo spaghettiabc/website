@@ -2,7 +2,7 @@
 
 ## Push content from the repo
 
-`content:push` sends [`seed/content/`](../site-structure.md#seed) to a site: policies, partner logos, Google reviews and the link to the Google profile, recipes, menus. It adds what is missing and skips what is already there, so it is safe to run again.
+`content:push` sends [`seed/content/`](../site-structure.md#seed) to a site: policies, partner logos, Google reviews and the link to the Google profile, recipes, menus, redirects. It adds what is missing and skips what is already there, so it is safe to run again.
 
 1. On the site, as an Admin, create a personal access token with scopes `content:read content:write media:write settings:manage`. Put it in `.env` as `EMDASH_TOKEN`. Do not widen the one GitHub uses.
 2. Deploy first, so that the site has the collections.
@@ -17,6 +17,7 @@ npm run content:push -- --url <site URL>
 - To overwrite one item, name it as the script prints it: `--replace menu:primary`. Edits made in the admin are lost.
 - The logos are a field of the homepage entry, and the Google profile link one of Impostazioni sito. If the entry does not exist yet, the field is skipped: create the entry, then run again.
 - If the entry has unpublished edits, the field is added to that draft: publish it in the admin.
+- After a push, `npm run redirects:verify -- --url <site URL>` follows every redirect and lists those that do not reach a working page. It needs no token. A rule that already existed with another destination is skipped by the push and reported here: use `--replace redirect:/old-path`.
 - **Do not push to production before the go-live import below.** It would no longer be empty, and EmDash would refuse the import.
 
 ## Copy content from one site to another
