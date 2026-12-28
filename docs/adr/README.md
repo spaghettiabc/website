@@ -54,3 +54,4 @@ Keep the choice, the boundary, the reason, and the rejected alternatives that ma
 - [0017 — Hosting environments are config; storage is created once, by hand](0017-hosting-environments.md) (`accepted`, [#119](https://github.com/spaghettiabc/website/issues/119))
 - [0018 — The seed is split into schema, real content, and demo data](0018-seed-split.md)
 - [0019 — Recensioni Google are entered by hand](0019-manual-google-reviews.md) (`accepted`)
+- [0020 — A Ricetta is structured fields, one dish per entry](0020-structured-recipes.md)
