@@ -421,6 +421,33 @@ export interface Review {
   terms?: Record<string, TaxonomyTerm[]>;
 }
 
+export interface Recipe {
+  id: string;
+  slug: string | null;
+  status: string;
+  title: string;
+  featured_image?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown>; darkVariant?: { id: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; filename?: string; mimeType?: string; blurhash?: string; dominantColor?: string; focalX?: number; focalY?: number; provider?: string; previewUrl?: string; meta?: Record<string, unknown> } };
+  prep_time?: string;
+  rest_time?: string;
+  servings?: string;
+  form_heading_diet?: boolean;
+  plant_based?: boolean;
+  gluten_free?: boolean;
+  form_heading_ingredients?: boolean;
+  ingredients?: { "heading"?: string | null; "items": string }[];
+  tools?: string;
+  form_heading_curiosity?: boolean;
+  curiosity?: PortableTextBlock[];
+  form_heading_method?: boolean;
+  method?: PortableTextBlock[];
+  createdAt: Date;
+  updatedAt: Date;
+  publishedAt: Date | null;
+  byline?: BylineSummary | null;
+  bylines?: ContentBylineCredit[];
+  terms?: Record<string, TaxonomyTerm[]>;
+}
+
 export interface SiteGlobal {
   id: string;
   slug: string | null;
@@ -469,6 +496,7 @@ declare module "emdash" {
     pages: Page;
     blog: Blog;
     reviews: Review;
+    recipes: Recipe;
     site_globals: SiteGlobal;
   }
   interface EmDashCollectionReferences {
