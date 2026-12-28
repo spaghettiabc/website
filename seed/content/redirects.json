@@ -43,13 +43,20 @@
 	},
 	{
 		"source": "/travel-to-puglia",
-		"destination": "/experiences",
+		"destination": "/contact?topic=tailored",
 		"type": 301,
 		"enabled": true,
 		"groupName": "wordpress-migration"
 	},
 	{
 		"source": "/podcast",
+		"destination": "/about-me",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/author/flavia",
 		"destination": "/about-me",
 		"type": 301,
 		"enabled": true,
