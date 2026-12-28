@@ -1,0 +1,653 @@
+[
+	{
+		"source": "/contacts",
+		"destination": "/contact",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/sensory-food-tour-polignano",
+		"destination": "/experiences/polignano-food-tour",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/polignano-sensory-food-tour-ita",
+		"destination": "/experiences/polignano-food-tour",
+		"type": 302,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/polignano-sensory-food-tour-fr",
+		"destination": "/experiences/polignano-food-tour",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/puglia-thebook",
+		"destination": "/books/bilingual",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/private-workshops",
+		"destination": "/contact?topic=tailored",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/travel-to-puglia",
+		"destination": "/experiences",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/podcast",
+		"destination": "/about-me",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/newsletter_ingredients",
+		"destination": "/",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/category/[...path]",
+		"destination": "/recipes",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/tag/[...path]",
+		"destination": "/recipes",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/onion-calzo",
+		"destination": "/recipes/onion-calzone-noyeast",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/golden-autumn-carbonara-vegeterarian",
+		"destination": "/recipes/carbonara-vegetarian-squash",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/risotto-aspaagus-bottarga",
+		"destination": "/recipes/creamy-risotto-asparagus",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/agnolotti-plin-tomato-potatoes",
+		"destination": "/recipes/agnolotti-plin-tomato-potatoes",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/arancini-with-cheese-and-ham",
+		"destination": "/recipes/arancini-with-cheese-and-ham",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/baked-cauliflower-papillote",
+		"destination": "/recipes/baked-cauliflower-papillote",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/baked-gnocchi-roman",
+		"destination": "/recipes/baked-gnocchi-roman",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/baked-sicilian-cannoli",
+		"destination": "/recipes/baked-sicilian-cannoli",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/baked-tagliatelle",
+		"destination": "/recipes/baked-tagliatelle",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/beet-potato-gnocchi",
+		"destination": "/recipes/beet-potato-gnocchi",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/breadballs-tomato-sauce",
+		"destination": "/recipes/breadballs-tomato-sauce",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/candied-orange-peels",
+		"destination": "/recipes/candied-orange-peels",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/carbonara-vegetarian-squash",
+		"destination": "/recipes/carbonara-vegetarian-squash",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/cavatelli-orecchiette-puglia-handmade",
+		"destination": "/recipes/cavatelli-orecchiette-puglia-handmade",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/cavatelli-squash-salsiccia-pecorini",
+		"destination": "/recipes/cavatelli-squash-salsiccia-pecorini",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/cherry-blossom-pasta",
+		"destination": "/recipes/cherry-blossom-pasta",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/chiacchiere",
+		"destination": "/recipes/chiacchiere",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/cocoa_pappardelle_hazelnuts",
+		"destination": "/recipes/cocoa-pappardelle-hazelnuts",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/colva-wheat-dead",
+		"destination": "/recipes/colva-wheat-dead",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/corzetti_octopus_potatoes",
+		"destination": "/recipes/corzetti-octopus-potatoes",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/crackers-nduja",
+		"destination": "/recipes/crackers-nduja",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/creamy-chickpeas-soup",
+		"destination": "/recipes/creamy-chickpeas-soup",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/creamy-risotto-asparagus",
+		"destination": "/recipes/creamy-risotto-asparagus",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/crespelle-radicchio-basil",
+		"destination": "/recipes/crespelle-radicchio-basil",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/crostata-pie-dried-figs-almonds",
+		"destination": "/recipes/crostata-pie-dried-figs-almonds",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/farinata-zucchini-onions",
+		"destination": "/recipes/farinata-zucchini-onions",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/farro-pastiera-apricot-chocolate",
+		"destination": "/recipes/farro-pastiera-apricot-chocolate",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/fcazz-a-livre-focaccia-pugliese",
+		"destination": "/recipes/fcazz-a-livre-focaccia-pugliese",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/focaccia-from-bari",
+		"destination": "/recipes/focaccia-from-bari",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/fried-rice-milano",
+		"destination": "/recipes/fried-rice-milano",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/golden-rules-perfect-bruschetta",
+		"destination": "/recipes/golden-rules-perfect-bruschetta",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/herring-tart",
+		"destination": "/recipes/herring-tart",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/home-made-ricotta",
+		"destination": "/recipes/home-made-ricotta",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/ligurian-farinata",
+		"destination": "/recipes/ligurian-farinata",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/linguine-pesto-potato-greenbeans",
+		"destination": "/recipes/linguine-pesto-potato-greenbeans",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/malloreddus-artichokes-dried-tomatoes",
+		"destination": "/recipes/malloreddus-artichokes-dried-tomatoes",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/millefoglie-custard",
+		"destination": "/recipes/millefoglie-custard",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/minestrone-golden-rules",
+		"destination": "/recipes/minestrone-golden-rules",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/mushroom-cotoletta",
+		"destination": "/recipes/mushroom-cotoletta",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/olive-leaves-pasta",
+		"destination": "/recipes/olive-leaves-pasta",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/onion-and-olive-focaccia",
+		"destination": "/recipes/onion-and-olive-focaccia",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/onion-calzone-noyeast",
+		"destination": "/recipes/onion-calzone-noyeast",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/orange-olives-cod",
+		"destination": "/recipes/orange-olives-cod",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/orecchiette-jerusalem-artichoke-olives",
+		"destination": "/recipes/orecchiette-jerusalem-artichoke-olives",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/orecchiette-tomato-confit-yogurt",
+		"destination": "/recipes/orecchiette-tomato-confit-yogurt",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/oregano-grissini",
+		"destination": "/recipes/oregano-grissini",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/pangrattato-3-recipes-to-recycle-stale-bread",
+		"destination": "/recipes/pangrattato-3-recipes-to-recycle-stale-bread",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/panzanella-knackebrod",
+		"destination": "/recipes/panzanella-knackebrod",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/panzerotti_from_bari",
+		"destination": "/recipes/panzerotti-from-bari",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/pasta-roasted-tomatoes",
+		"destination": "/recipes/pasta-roasted-tomatoes",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/pepparmisu",
+		"destination": "/recipes/pepparmisu",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/piadina",
+		"destination": "/recipes/piadina",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/pizzaiola-pasta",
+		"destination": "/recipes/pizzaiola-pasta",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/polenta-pizza-eggplant-feta",
+		"destination": "/recipes/polenta-pizza-eggplant-feta",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/polenta-porcini-leeks",
+		"destination": "/recipes/polenta-porcini-leeks",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/potato-pitta-salento",
+		"destination": "/recipes/potato-pitta-salento",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/pulses-vegetable-summer-recipe-veg",
+		"destination": "/recipes/pulses-vegetable-summer-recipe-veg",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/quick-marinated-radishes",
+		"destination": "/recipes/quick-marinated-radishes",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/red-wine-apples-mascarpone-cream",
+		"destination": "/recipes/red-wine-apples-mascarpone-cream",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/redkale-squash-orange-salad",
+		"destination": "/recipes/redkale-squash-orange-salad",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/rice-pice-snap-peas-asparagus",
+		"destination": "/recipes/rice-pice-snap-peas-asparagus",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/roasted-cauliflower-beetroot-salad",
+		"destination": "/recipes/roasted-cauliflower-beetroot-salad",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/rolls-swiss-chard-parmigiana",
+		"destination": "/recipes/rolls-swiss-chard-parmigiana",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/roman-style-artichokes",
+		"destination": "/recipes/roman-style-artichokes",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/rye-sbrisolona-cake",
+		"destination": "/recipes/rye-sbrisolona-cake",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/salted-cod-red-wine",
+		"destination": "/recipes/salted-cod-red-wine",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/savory-pie-chards",
+		"destination": "/recipes/savory-pie-chards",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/schiacciata-grapes-tuscany",
+		"destination": "/recipes/schiacciata-grapes-tuscany",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/spaghetti-green-beans",
+		"destination": "/recipes/spaghetti-green-beans",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/spaghetti_crab_sauce",
+		"destination": "/recipes/spaghetti-crab-sauce",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/spinach-pancakes",
+		"destination": "/recipes/spinach-pancakes",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/spoja-lorda",
+		"destination": "/recipes/spoja-lorda",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/stuffed-eggplants-melanzane-mbuttunate",
+		"destination": "/recipes/stuffed-eggplants-melanzane-mbuttunate",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/stuffed-ligurian-vegetables",
+		"destination": "/recipes/stuffed-ligurian-vegetables",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/sundried-tomato-pesto",
+		"destination": "/recipes/sundried-tomato-pesto",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/super-quick-bread-pizza",
+		"destination": "/recipes/super-quick-bread-pizza",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/sweet-rice-cake",
+		"destination": "/recipes/sweet-rice-cake",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/triddhi-pasta-broth",
+		"destination": "/recipes/triddhi-pasta-broth",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/tutorial-pici-spaghetti-tuscany",
+		"destination": "/recipes/tutorial-pici-spaghetti-tuscany",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/vegetarian-tortano",
+		"destination": "/recipes/vegetarian-tortano",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/vegetarian-tortellini-peel-broth",
+		"destination": "/recipes/vegetarian-tortellini-peel-broth",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	},
+	{
+		"source": "/zucchini-ricotta-caper-pie",
+		"destination": "/recipes/zucchini-ricotta-caper-pie",
+		"type": 301,
+		"enabled": true,
+		"groupName": "wordpress-migration"
+	}
+]
