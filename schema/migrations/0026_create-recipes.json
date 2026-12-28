@@ -9,7 +9,9 @@
 				"slug": "recipes",
 				"label": "Ricette",
 				"labelSingular": "Ricetta",
+				"icon": "cooking-pot",
 				"urlPattern": "/recipes/{slug}",
+				"sortOrder": 48,
 				"supports": [
 					"drafts",
 					"preview",

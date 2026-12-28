@@ -898,6 +898,8 @@
 			"slug": "recipes",
 			"label": "Ricette",
 			"labelSingular": "Ricetta",
+			"icon": "cooking-pot",
+			"sortOrder": 48,
 			"urlPattern": "/recipes/{slug}",
 			"supports": [
 				"drafts",
