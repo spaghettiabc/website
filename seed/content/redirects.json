@@ -407,7 +407,7 @@
 	},
 	{
 		"source": "/pangrattato-3-recipes-to-recycle-stale-bread",
-		"destination": "/recipes/pangrattato-3-recipes-to-recycle-stale-bread",
+		"destination": "/recipes/aubergine-polpette-mint",
 		"type": 301,
 		"enabled": true,
 		"groupName": "wordpress-migration"
@@ -477,7 +477,7 @@
 	},
 	{
 		"source": "/pulses-vegetable-summer-recipe-veg",
-		"destination": "/recipes/pulses-vegetable-summer-recipe-veg",
+		"destination": "/recipes/red-lentils-spinach-tomato-salad",
 		"type": 301,
 		"enabled": true,
 		"groupName": "wordpress-migration"
