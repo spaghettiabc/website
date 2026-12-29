@@ -1,11 +1,17 @@
 /**
  * Consent Gate — shared first-party grant/withdraw for third-party embeds.
- * Providers (Calendly, Turnstile) adapt behind this seam; cookie,
+ * Providers (Calendly, Turnstile, rich text embeds) adapt behind this seam; cookie,
  * return-path, and ≤6mo retention stay here so §8/§9 never reinvent them.
  */
 
 /** Known embed purposes — allowlisted so the POST endpoint rejects garbage. */
-const CONSENT_PURPOSES = ["calendly", "turnstile"] as const;
+const CONSENT_PURPOSES = [
+	"calendly",
+	"turnstile",
+	"youtube",
+	"vimeo",
+	"google-maps",
+] as const;
 export type ConsentPurpose = (typeof CONSENT_PURPOSES)[number];
 
 /** One first-party technical cookie (D1); value = sorted purpose ids. */

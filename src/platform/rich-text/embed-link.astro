@@ -1,0 +1,36 @@
+---
+/** An embed block that never loads anything from outside: own content, or a link. */
+import { resolveLocale, t } from "../i18n/utils";
+import EmbedMarkup from "./embed-markup.astro";
+import {
+	embedProviderName,
+	resolveEmbedSource,
+	type EmbedNode,
+} from "./embed-source.ts";
+
+interface Props {
+	node: EmbedNode;
+}
+
+const { node } = Astro.props;
+const locale = resolveLocale(Astro.currentLocale);
+const source = resolveEmbedSource(node);
+const site =
+	source.kind === "provider"
+		? embedProviderName(source.provider)
+		: source.kind === "unlisted"
+			? source.host
+			: "";
+---
+
+{
+	source.kind === "own" ? (
+		<EmbedMarkup node={node} />
+	) : (
+		<p>
+			<a class="text-link" href={source.href} rel="noopener noreferrer" target="_blank">
+				{t(locale, "embedOpen", { site })}
+			</a>
+		</p>
+	)
+}

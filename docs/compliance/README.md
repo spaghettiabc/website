@@ -8,7 +8,7 @@ Privacy, cookie and consumer-law work for launch. **Not legal advice.**
 
 ## Rules for code
 
-- **Every third-party embed goes behind the Consent Gate** ([ADR 0011](../adr/0011-consent-gate.md)), including any future video, map, iframe or HTML block Flavia can add. A new provider also goes into the privacy and cookie policies.
+- **Every third-party embed goes behind the Consent Gate** ([ADR 0011](../adr/0011-consent-gate.md)), including any future video, map, iframe or HTML block Flavia can add. A new provider also goes into the privacy and cookie policies. Rich text goes through `src/platform/rich-text/`, which only links to providers it does not list.
 - **No personal data in Worker logs:** log IDs, never names or emails. Log entries cannot be deleted for one person.
 - **Production D1 and R2 need the `eu` jurisdiction.** Cloudflare only lets you set it at creation.
 

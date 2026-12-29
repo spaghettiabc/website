@@ -6,7 +6,8 @@
  * Inline editing saves an element's whole text, so `edit.*` sits on an element
  * that holds the stored value alone: labels like “Prep:” stay outside it.
  */
-import { Image, PortableText } from "emdash/ui";
+import { Image } from "emdash/ui";
+import RichText from "../../../platform/rich-text/rich-text.astro";
 import ArrowLeft from "@lucide/astro/icons/arrow-left";
 import Clock from "@lucide/astro/icons/clock";
 import Download from "@lucide/astro/icons/download";
@@ -198,7 +199,7 @@ const { back, edit, labels, ...recipe } = buildSchedaRicetta(
 							{labels.curiosity}
 						</h2>
 						<div class="recipe-detail__curiosity type-body">
-							<PortableText value={recipe.curiosity as never} />
+							<RichText value={recipe.curiosity as never} />
 						</div>
 					</section>
 				)
@@ -221,7 +222,7 @@ const { back, edit, labels, ...recipe } = buildSchedaRicetta(
 							</strong>
 						</p>
 						<div class="recipe-detail__steps">
-							<PortableText value={recipe.steps as never} />
+							<RichText value={recipe.steps as never} />
 						</div>
 					</div>
 				</section>

@@ -3,7 +3,7 @@ import CircleAlert from "@lucide/astro/icons/circle-exclamation-point";
 import CircleCheck from "@lucide/astro/icons/circle-check";
 import TriangleAlert from "@lucide/astro/icons/triangle-exclamation-point";
 import { getPluginSetting } from "emdash";
-import { PortableText } from "emdash/ui";
+import RichText from "../../platform/rich-text/rich-text.astro";
 import {
 	CONTACT_EMAIL_PATTERN,
 	CONTACT_FIELD_MAX,
@@ -228,7 +228,7 @@ const spamCheck = turnstileSiteKey && {
 									class="contact-form__privacy-copy"
 									{...privacyNoticeEdit}
 								>
-									<PortableText value={privacyNotice} />
+									<RichText value={privacyNotice} insideForm />
 								</div>
 							)
 						}
