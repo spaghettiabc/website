@@ -1,5 +1,6 @@
 ---
-import { PortableText, type BlockComponentProps } from "emdash/ui";
+import type { BlockComponentProps } from "emdash/ui";
+import RichText from "../../../platform/rich-text/rich-text.astro";
 import type { PageContentEditorialDuoBlock } from "../../../../emdash-env";
 import EditorialMedia from "../editorial-media.astro";
 
@@ -27,7 +28,7 @@ const hasStackImage = Boolean(value.stack_image?.id);
 		]}
 	>
 		<div class="editorial-duo__body type-body editorial-richtext">
-			<PortableText value={value.body} />
+			<RichText value={value.body} />
 		</div>
 
 		{

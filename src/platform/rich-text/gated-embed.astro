@@ -1,0 +1,70 @@
+---
+import ConsentGate from "../consent-gate/consent-gate.astro";
+import { readConsentGrant } from "../consent-gate/index.ts";
+import type { Locale, UiKey } from "../i18n/ui";
+import { t } from "../i18n/utils";
+import EmbedMarkup from "./embed-markup.astro";
+import {
+	embedProviderName,
+	type EmbedNode,
+	type EmbedProvider,
+} from "./embed-source.ts";
+
+interface Props {
+	node: EmbedNode;
+	provider: EmbedProvider;
+	/** The same content on the provider's own site. */
+	href: string;
+	locale: Locale;
+	/** Page path for the consent POST; `Astro.url` is the island endpoint here. */
+	returnPath: string;
+	id?: string;
+	/** Set on the island fallback, so the cacheable page never reads the cookie. */
+	consented?: boolean;
+}
+
+/**
+ * One text per provider, because consent must name what the cookies are for and
+ * that differs. Keep them in step with the cookie policy.
+ */
+const CONSENT_BODY = {
+	youtube: "embedConsentYoutube",
+	vimeo: "embedConsentVimeo",
+	"google-maps": "embedConsentGoogleMaps",
+} as const satisfies Record<EmbedProvider, UiKey>;
+
+const {
+	node,
+	provider,
+	href,
+	locale,
+	returnPath,
+	id,
+	consented = readConsentGrant(Astro, provider),
+} = Astro.props;
+const site = embedProviderName(provider);
+---
+
+<div class="gated-embed" id={id}>
+	<ConsentGate
+		locale={locale}
+		consented={consented}
+		purpose={provider}
+		title={site}
+		body={t(locale, CONSENT_BODY[provider])}
+		loadLabel={t(locale, "embedConsentLoad", { site })}
+		fallbackHref={href}
+		fallbackLabel={t(locale, "embedOpen", { site })}
+		returnPath={returnPath}
+	>
+		<EmbedMarkup node={node} />
+	</ConsentGate>
+</div>
+
+<style>
+	.gated-embed {
+		margin-block: 1.5rem;
+		/* Clears the sticky header when the consent round trip returns here. */
+		scroll-margin-top: 7rem;
+	}
+</style>

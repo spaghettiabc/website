@@ -77,7 +77,7 @@ Messaggio di interesse inviato dal visitatore dalla colonna Richiesta della Sche
 _Avoid_: prenotazione, booking; form esperienza separato dal contatto
 
 **Consent Gate**:
-Shared first-party gate in front of every third-party embed (`src/platform/consent-gate/`, `/api/consent`): placeholder that names the provider, POST grant without JS, one technical cookie (purpose tokens, ≤6 months), and withdraw for footer Cookie settings. Providers (Calendly Prenotazione; Turnstile on Modulo contatti) keep only their boot/DOM adapter + copy; they do not own cookie or return-path. Scheda Esperienza (`kind` tour) mounts the cookie-aware Calendly host as a server island (`src/surfaces/tour/scheda/prenotazione/prenotazione-embed.astro`) so route caching can share the scheda shell.
+Shared first-party gate in front of every third-party embed (`src/platform/consent-gate/`, `/api/consent`): placeholder that names the provider, POST grant without JS, one technical cookie (purpose tokens, ≤6 months), and withdraw for footer Cookie settings. Providers (Calendly Prenotazione; Turnstile on Modulo contatti; YouTube, Vimeo and Google Maps in rich text) keep only their boot/DOM adapter + copy; they do not own cookie or return-path. Scheda Esperienza (`kind` tour) mounts the cookie-aware Calendly host as a server island (`src/surfaces/tour/scheda/prenotazione/prenotazione-embed.astro`) so route caching can share the scheda shell.
 _Avoid_: CMP; site-wide cookie banner; per-vendor consent modules that reimplement grant/cookie/return-path; inventing a second DOM boot adapter before a second embed exists; baking grant state into a shared cached Scheda HTML
 
 **Fase embed Prenotazione**:

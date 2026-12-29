@@ -15,7 +15,8 @@ describe("consent purpose allowlist", () => {
 	it("accepts known purposes only", () => {
 		assert.equal(isConsentPurpose("calendly"), true);
 		assert.equal(isConsentPurpose("turnstile"), true);
-		assert.equal(isConsentPurpose("youtube"), false);
+		assert.equal(isConsentPurpose("youtube"), true);
+		assert.equal(isConsentPurpose("example.com"), false);
 		assert.equal(isConsentPurpose(""), false);
 		assert.equal(isConsentPurpose(undefined), false);
 	});

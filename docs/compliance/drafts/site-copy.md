@@ -55,3 +55,35 @@ The form already adds the link to the privacy policy.
 > Spaghetti ABC di Flavia Giordano · Via Comite Fanelli 7, 70044 Polignano a Mare (BA), Italy · P.IVA IT08888330720 · flavia@spaghettiabc.com
 
 Add the REA number and PEC if she has them.
+
+## Cookie policy: videos and maps (new section, after the anti-spam check)
+
+To add in the staging admin, English and Italian on the same page. "In short", "What this site saves" and "How to change your mind" name only the calendar and the anti-spam check: add videos and maps there too.
+
+> **Videos and maps (YouTube, Vimeo, Google Maps)**
+>
+> Some pages may include a video or a map. It loads only if you choose "Load from…", and the page then connects to that service, which can read and save cookies on your device. We ask separately for each service. If you do not want these cookies on this site, choose "Open on…" instead.
+>
+> - **YouTube** (Google): to run and protect the service, for statistics, and to personalise content and ads, depending on your Google settings.
+> - **Google Maps** (Google): Google does not list separate purposes for maps shown on other sites, so its general ones apply, including statistics and personalised ads.
+> - **Vimeo**: viewing statistics for the owner of the video (**vuid**, 2 years), player settings such as volume and quality (**player**, 1 year), and security.
+>
+> For the current details see [how Google uses cookies](https://policies.google.com/technologies/cookies), [how Google uses data from sites that use its services](https://policies.google.com/technologies/partner-sites) and [Vimeo's player cookies](https://help.vimeo.com/hc/en-us/articles/26080940921361-Vimeo-Player-Cookies).
+
+> **Video e mappe (YouTube, Vimeo, Google Maps)**
+>
+> Alcune pagine possono contenere un video o una mappa. Si carica solo se scegli "Load from…" (carica da), e la pagina si collega allora a quel servizio, che può leggere e salvare cookie sul tuo dispositivo. Te lo chiediamo separatamente per ogni servizio. Se non vuoi questi cookie su questo sito, scegli "Open on…" (apri su).
+>
+> - **YouTube** (Google): per far funzionare e proteggere il servizio, per statistiche e per personalizzare contenuti e annunci, secondo le tue impostazioni Google.
+> - **Google Maps** (Google): Google non indica finalità separate per le mappe mostrate su altri siti, quindi valgono quelle generali, comprese statistiche e annunci personalizzati.
+> - **Vimeo**: statistiche di visione per il proprietario del video (**vuid**, 2 anni), impostazioni del player come volume e qualità (**player**, 1 anno) e sicurezza.
+>
+> Per i dettagli aggiornati vedi [come Google usa i cookie](https://policies.google.com/technologies/cookies), [come Google usa i dati dei siti che usano i suoi servizi](https://policies.google.com/technologies/partner-sites) e i [cookie del player di Vimeo](https://help.vimeo.com/hc/en-us/articles/26080940921361-Vimeo-Player-Cookies).
+
+## Privacy policy: who receives your data (changes)
+
+> - **Google** (Ireland and USA): our email, our Google Business Profile, and YouTube videos and Google Maps if you choose to load them. [Privacy policy](https://policies.google.com/privacy)
+> - **Vimeo.com, Inc.** (USA): videos, if you choose to load them. [Privacy policy](https://vimeo.com/legal/privacy/policy)
+
+> - **Google** (Irlanda e USA): la nostra posta elettronica, il nostro profilo Google Business e, se scegli di caricarli, i video di YouTube e le mappe di Google Maps. [Informativa](https://policies.google.com/privacy)
+> - **Vimeo.com, Inc.** (USA): video, se scegli di caricarli. [Informativa](https://vimeo.com/legal/privacy/policy)

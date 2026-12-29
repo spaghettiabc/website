@@ -1,0 +1,25 @@
+---
+/**
+ * The only way to render Portable Text on this site. EmDash's own `PortableText`
+ * loads iframes and videos from other sites straight away; here they go through
+ * the Consent Gate (ADR 0011).
+ */
+import { PortableText } from "emdash/ui";
+import type { ComponentProps } from "astro/types";
+import EmbedBlock from "./embed-block.astro";
+import EmbedLink from "./embed-link.astro";
+
+interface Props {
+	value: ComponentProps<typeof PortableText>["value"];
+	/** Set inside a `<form>`: the gate has its own form, and forms cannot nest. */
+	insideForm?: boolean;
+}
+
+const { value, insideForm = false } = Astro.props;
+const Embed = insideForm ? EmbedLink : EmbedBlock;
+---
+
+<PortableText
+	value={value}
+	components={{ type: { iframe: Embed, embed: Embed, htmlBlock: Embed } }}
+/>

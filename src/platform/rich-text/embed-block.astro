@@ -1,0 +1,37 @@
+---
+/**
+ * An embed block in rich text. A listed provider gets the Consent Gate as a server
+ * island, so the grant cookie never reaches the cacheable page.
+ */
+import { resolveLocale } from "../i18n/utils";
+import EmbedLink from "./embed-link.astro";
+import { resolveEmbedSource, type EmbedNode } from "./embed-source.ts";
+import GatedEmbed from "./gated-embed.astro";
+
+interface Props {
+	node: EmbedNode;
+}
+
+const { node } = Astro.props;
+const source = resolveEmbedSource(node);
+const id = node._key ? `embed-${node._key}` : undefined;
+const gate = source.kind === "provider" && {
+	node,
+	provider: source.provider,
+	href: source.href,
+	locale: resolveLocale(Astro.currentLocale),
+	id,
+	/** Hash keeps the embed in view after the no-JS POST → 303 round trip. */
+	returnPath: `${Astro.url.pathname}${Astro.url.search}${id ? `#${id}` : ""}`,
+};
+---
+
+{
+	gate ? (
+		<GatedEmbed server:defer {...gate}>
+			<GatedEmbed slot="fallback" {...gate} consented={false} />
+		</GatedEmbed>
+	) : (
+		<EmbedLink node={node} />
+	)
+}

@@ -1,5 +1,6 @@
 ---
-import { PortableText, type BlockComponentProps } from "emdash/ui";
+import type { BlockComponentProps } from "emdash/ui";
+import RichText from "../../../platform/rich-text/rich-text.astro";
 import type { PageContentEditorialSplitBlock } from "../../../../emdash-env";
 import EditorialMedia from "../editorial-media.astro";
 
@@ -17,7 +18,7 @@ const hasImage = Boolean(value.image?.id);
 >
 	<div class="editorial-split__copy">
 		<div class="editorial-split__body type-body editorial-richtext">
-			<PortableText value={value.body} />
+			<RichText value={value.body} />
 		</div>
 	</div>
 

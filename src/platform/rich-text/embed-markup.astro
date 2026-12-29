@@ -1,0 +1,15 @@
+---
+/** EmDash's own markup for an embed block. Contacts the outside site: see `embed-block.astro`. */
+import { Embed, HtmlBlock, Iframe } from "emdash/ui";
+import type { EmbedNode } from "./embed-source.ts";
+
+interface Props {
+	node: EmbedNode;
+}
+
+const { node } = Astro.props;
+---
+
+{node._type === "iframe" && <Iframe node={node as never} />}
+{node._type === "embed" && <Embed node={node as never} />}
+{node._type === "htmlBlock" && <HtmlBlock node={node as never} />}

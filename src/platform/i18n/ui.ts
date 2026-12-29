@@ -71,9 +71,17 @@ export const ui = {
 		calendlyButtonText: "Book tour",
 		calendlyConsentTitle: "Book with Calendly",
 		calendlyConsentBody:
-			"The booking calendar is provided by Calendly, with payment via Stripe. Load it only if you accept their cookies.",
+			"The booking calendar is provided by Calendly, with payment via Stripe. Loading it lets them and their partners use cookies, including for statistics and marketing.",
 		calendlyConsentLoad: "Load booking calendar",
 		calendlyConsentFallback: "Open booking on Calendly",
+		embedConsentYoutube:
+			"This content comes from YouTube. Loading it lets Google, which owns YouTube, use cookies, including for statistics and personalised ads.",
+		embedConsentVimeo:
+			"This content comes from Vimeo. Loading it lets Vimeo use cookies for viewing statistics, player settings and security.",
+		embedConsentGoogleMaps:
+			"This map comes from Google Maps. Loading it lets Google use cookies, including for statistics and personalised ads.",
+		embedConsentLoad: "Load from {site}",
+		embedOpen: "Open on {site}",
 		faqHeading: "Frequently asked questions",
 		reviewGoogleList: "Google reviews",
 		reviewSeeOnGoogle: "See on Google",
@@ -216,9 +224,17 @@ export const ui = {
 		calendlyButtonText: "Prenota tour",
 		calendlyConsentTitle: "Prenota con Calendly",
 		calendlyConsentBody:
-			"Il calendario di prenotazione è gestito da Calendly, con pagamento via Stripe. Caricalo solo se accetti i loro cookie.",
+			"Il calendario di prenotazione è gestito da Calendly, con pagamento via Stripe. Se lo carichi, loro e i loro partner possono usare cookie, anche di statistica e marketing.",
 		calendlyConsentLoad: "Carica il calendario",
 		calendlyConsentFallback: "Apri la prenotazione su Calendly",
+		embedConsentYoutube:
+			"Questo contenuto è di YouTube. Se lo carichi, Google, a cui appartiene YouTube, può usare cookie, anche di statistica e per annunci personalizzati.",
+		embedConsentVimeo:
+			"Questo contenuto è di Vimeo. Se lo carichi, Vimeo può usare cookie per statistiche di visione, impostazioni del player e sicurezza.",
+		embedConsentGoogleMaps:
+			"Questa mappa è di Google Maps. Se la carichi, Google può usare cookie, anche di statistica e per annunci personalizzati.",
+		embedConsentLoad: "Carica da {site}",
+		embedOpen: "Apri su {site}",
 		faqHeading: "Domande frequenti",
 		reviewGoogleList: "Recensioni Google",
 		reviewSeeOnGoogle: "Vedi su Google",
