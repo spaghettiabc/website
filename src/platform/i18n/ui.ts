@@ -71,7 +71,7 @@ export const ui = {
 		calendlyButtonText: "Book tour",
 		calendlyConsentTitle: "Book with Calendly",
 		calendlyConsentBody:
-			"The booking calendar is provided by Calendly, with payment via Stripe. Load it only if you accept their cookies.",
+			"The booking calendar is provided by Calendly, with payment via Stripe. Loading it lets them and their partners use cookies, including for statistics and marketing.",
 		calendlyConsentLoad: "Load booking calendar",
 		calendlyConsentFallback: "Open booking on Calendly",
 		faqHeading: "Frequently asked questions",
@@ -216,7 +216,7 @@ export const ui = {
 		calendlyButtonText: "Prenota tour",
 		calendlyConsentTitle: "Prenota con Calendly",
 		calendlyConsentBody:
-			"Il calendario di prenotazione è gestito da Calendly, con pagamento via Stripe. Caricalo solo se accetti i loro cookie.",
+			"Il calendario di prenotazione è gestito da Calendly, con pagamento via Stripe. Se lo carichi, loro e i loro partner possono usare cookie, anche di statistica e marketing.",
 		calendlyConsentLoad: "Carica il calendario",
 		calendlyConsentFallback: "Apri la prenotazione su Calendly",
 		faqHeading: "Domande frequenti",

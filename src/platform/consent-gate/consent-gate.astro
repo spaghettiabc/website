@@ -3,6 +3,8 @@ import {
 	CONSENT_ENDPOINT,
 	type ConsentPurpose,
 } from "./index.ts";
+import { localePath, resolveLocale, t } from "../i18n/utils";
+import { legalPagePath } from "../public-routes";
 
 /**
  * Shared Consent Gate shell (D1–D2): placeholder + POST grant before the
@@ -17,6 +19,8 @@ interface Props {
 	fallbackHref: string;
 	fallbackLabel: string;
 	returnPath: string;
+	/** Pass it inside a server island, where the URL carries no page locale. */
+	locale?: string;
 	/** Optional host shell class when gated (layout height etc.). */
 	class?: string;
 	style?: string;
@@ -37,11 +41,15 @@ const {
 	fallbackHref,
 	fallbackLabel,
 	returnPath,
+	locale: localeProp,
 	class: className,
 	style,
 	id,
 	formId,
 } = Astro.props;
+const locale = resolveLocale(localeProp ?? Astro.currentLocale);
+// Opens in a new tab: the gate can sit in a half-filled form.
+const cookiePolicyHref = localePath(locale, legalPagePath("cookies-policy"));
 const FormTag = formId ? "div" : "form";
 const formAttributes = formId
 	? {}
@@ -59,7 +67,10 @@ const formAttributes = formId
 		>
 			<div class="consent-gate__panel">
 				<p class="consent-gate__title">{title}</p>
-				<p class="consent-gate__body">{body}</p>
+				<p class="consent-gate__body">
+					{body}{" "}
+					<a href={cookiePolicyHref} target="_blank">{t(locale, "footerCookies")}</a>
+				</p>
 				<FormTag class="consent-gate__form" {...formAttributes}>
 					<input type="hidden" name="intent" value="grant" form={formId} />
 					<input type="hidden" name="purpose" value={purpose} form={formId} />
@@ -124,6 +135,7 @@ const formAttributes = formId
 		color: var(--muted, #5a5a56);
 	}
 
+	.consent-gate__body a,
 	.consent-gate__fallback a {
 		color: inherit;
 		text-decoration: underline;
